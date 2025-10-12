@@ -40,13 +40,6 @@ This website serves as my **digital portfolio**, designed to:
 
 ---
 
-## 📸 Screenshots
-*(Add screenshots of your portfolio interface here)*
-
-Example:
-
----
-
 ## ⚙️ Run Locally
 
 If you’d like to clone and run this project locally:
